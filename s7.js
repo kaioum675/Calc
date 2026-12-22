@@ -83,8 +83,8 @@ function calcu() {
 
   // ===== المجموع العام =====
   let total =
-    hyd*2 + ba*2 + rdm*2 + mds*3 + topo*2 + py*2 + code*2 +
-    eme*1 + dao*2 + stage*1;
+    hyd*2 + ba*2 + rdm*3 + mds*2 + topo*2 + py*2 + code*1 +
+    eme*2 + dao*2 + stage*1;
 
   let general = total / 19; // عدد المواد
 
